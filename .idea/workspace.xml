@@ -1,23 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
+
+<!--
+ Copyright 2026 秦云 <qinyun_77@163.com>. All rights reserved.
+ Use of this source code is governed by a MIT style
+ license that can be found in the LICENSE file. The original repo for
+ this file is https://github.com/onexstack/miniblog. The professional
+ version of this repository is https://github.com/onexstack/onex.
+-->
+
 <project version="4">
   <component name="AutoImportSettings">
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
     <list default="true" id="64a0b4a9-d5e2-443e-8039-669ffae9a613" name="Changes" comment="first commit!!">
-      <change afterPath="$PROJECT_DIR$/cmd/gen-gorm-model/gen_gorm_model.go" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/configs/miniblog.sql" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/internal/apiserver/model/casbin_rule.gen.go" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/internal/apiserver/model/hook.go" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/internal/apiserver/model/post.gen.go" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/internal/apiserver/model/user.gen.go" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/internal/pkg/rid/rid.go" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/internal/pkg/rid/salt.go" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/internal/apiserver/store/store.go" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/_output/mb-apiserver" beforeDir="false" afterPath="$PROJECT_DIR$/_output/mb-apiserver" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/go.mod" beforeDir="false" afterPath="$PROJECT_DIR$/go.mod" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/go.sum" beforeDir="false" afterPath="$PROJECT_DIR$/go.sum" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/go.work.sum" beforeDir="false" afterPath="$PROJECT_DIR$/go.work.sum" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -35,7 +33,7 @@
   <component name="Git.Settings">
     <option name="RECENT_BRANCH_BY_REPOSITORY">
       <map>
-        <entry key="$PROJECT_DIR$" value="feature/s11" />
+        <entry key="$PROJECT_DIR$" value="feature/s12" />
       </map>
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -62,7 +60,7 @@
     &quot;RunOnceActivity.go.migrated.go.modules.settings&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.go.modules.automatic.dependencies.download&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.go.modules.go.list.on.any.changes.was.set&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;feature/s12&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;feature/s13&quot;,
     &quot;go.import.settings.migrated&quot;: &quot;true&quot;,
     &quot;last_opened_file_path&quot;: &quot;/home/qy/golang/src/github.com/onexstack/miniblog&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
@@ -88,7 +86,7 @@
       <window_info anchor="bottom" id="File Transfer" show_stripe_button="false" />
       <window_info anchor="bottom" id="Find" />
       <window_info anchor="bottom" id="Version Control" order="0" weight="0.3080271" />
-      <window_info active="true" anchor="bottom" id="Terminal" order="1" sideWeight="0.50027204" visible="true" weight="0.32798833" />
+      <window_info active="true" anchor="bottom" id="Terminal" order="1" sideWeight="0.50027204" visible="true" weight="0.32800388" />
       <window_info anchor="bottom" id="Problems" order="2" />
       <window_info anchor="bottom" id="Problems View" order="3" weight="0.3080271" />
       <window_info anchor="bottom" id="Run" order="4" weight="0.30862403" />
